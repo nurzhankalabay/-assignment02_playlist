@@ -82,7 +82,7 @@ public class Playlist {
     @Override
     public String toString() {
         int total = totalSeconds();
-        return String.format("%s | %d / %d | %d:%02d", name, count, songs.length,
+        return String.format(java.util.Locale.ROOT, "%s | %d / %d | %d:%02d", name, count, songs.length,
                 total / 60, total % 60);
     }
 
