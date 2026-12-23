@@ -20,11 +20,11 @@ java -cp out LabTests
 
 ### Main output
 
-![Demo showing three plays of Nurzhan in both playlists](docs/screenshots/Main.png)
+![Demo showing three plays of Nurzhan in both playlists](docs/screenshots/Main_result.jpg)
 
 ### LabTests output
 
-![All 28 checks passed](docs/screenshots/LabTests.png)
+![All 28 checks passed](docs/screenshots/Lab_result.jpg)
 
 ## 3. Design and debugging
 
